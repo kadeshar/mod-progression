@@ -1,23 +1,23 @@
-DELETE FROM `disables` WHERE `sourceType` = 1 AND `entry` IN (550, 4903, 7028, 7029, 7041, 7064, 7065, 7067, 7068, 7070, 7441, 7492, 7494, 8181, 8800, 8286, 8556, 8557, 8558, 8689, 8690, 8691, 8692, 8693, 8694, 8695, 8696, 8697, 8698, 8699, 8700, 8701, 8702, 8703, 8704, 8705, 8706, 8707, 8708, 8709, 8710, 8711, 8712, 8922, 8923, 9023, 9248, 11009, 11123, 11124, 11130, 11211, 11215, 11481, 14100, 14111, 14351);
+DELETE FROM `disables` WHERE `sourceType` = 1 AND `entry` IN (550, 4903, 5527, 6521, 6522, 6566, 7068, 7070, 7441, 7492, 7494, 7562, 7637, 7638, 7670, 8181, 8800, 8286, 8556, 8557, 8558, 8689, 8690, 8691, 8692, 8693, 8694, 8695, 8696, 8697, 8698, 8699, 8700, 8701, 8702, 8703, 8704, 8705, 8706, 8707, 8708, 8709, 8710, 8711, 8712, 8922, 8923, 9023, 9248, 10460, 10461, 10462, 10463, 10575, 10686, 10883, 11009, 11123, 11124, 11130, 11143, 11204, 11211, 11212, 11213, 11215, 11225, 11481, 13432, 14100, 14111, 14351, 26012, 26013);
 DELETE FROM `disables` WHERE `sourceType` = 2 AND `entry` IN (249, 269, 309, 349, 409, 429, 469, 509, 531, 532, 533, 534, 540, 542, 543, 544, 545, 546, 547, 548, 550, 552, 553, 554, 555, 556, 557, 558, 560, 564, 565, 568, 574, 575, 576, 578, 580, 585, 595, 599, 600, 601, 602, 603, 604, 608, 615, 616, 619, 624, 631, 632, 649, 650, 658, 668, 724);
 DELETE FROM `disables` WHERE `sourceType` = 3 AND `entry` IN (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 30, 32);
 DELETE FROM `disables` WHERE `sourceType` = 4 AND `entry` IN (12558, 12559, 12564, 12565, 12566, 12567, 12568, 12569);
 DELETE FROM `disables` WHERE `sourceType` = 5 AND `entry` IN (1, 2, 3, 4, 5, 6, 7);
 DELETE FROM `disables` WHERE `sourceType` = 9 AND `entry` IN (3, 4, 5, 14, 15, 18, 19, 20, 21, 23, 24, 26, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 70, 71, 76, 77, 90, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115);
-DELETE FROM `disables` WHERE `sourceType` = 10 AND `entry` IN (18563, 18564, 18646, 18665, 18705, 18987, 21877, 27859, 27860, 31952);
+DELETE FROM `disables` WHERE `sourceType` = 10 AND `entry` IN (18563, 18564, 18646, 18665, 18705, 18987, 21877, 23777, 23797, 27859, 27860, 31952, 33114, 33115);
 INSERT INTO `disables` (`sourceType`, `entry`, `flags`, `params_0`, `params_1`, `comment`) VALUES
 (1, 4903, 0, '', '', 'Warlord\'s Command'), -- Phase 1
-(1, 7028, 0, '', '', 'Twisted Evils'), -- Phase 1
-(1, 7029, 0, '', '', 'Vyletongue Corruption'), -- Phase 1
-(1, 7041, 0, '', '', 'Vyletongue Corruption'), -- Phase 1
-(1, 7064, 0, '', '', 'Corruption of Earth and Seed'), -- Phase 1
-(1, 7065, 0, '', '', 'Corruption of Earth and Seed'), -- Phase 1
-(1, 7067, 0, '', '', 'The Pariah\'s Instructions'), -- Phase 1
+(1, 5527, 0, '', '', 'A Reliquary of Purity'), -- Phase 2
+(1, 6566, 0, '', '', 'What the Wind Carries'), -- Phase 1
 (1, 7068, 0, '', '', 'Shadowshard Fragments'), -- Phase 1
 (1, 7070, 0, '', '', 'Shadowshard Fragments'), -- Phase 1
 (1, 7441, 0, '', '', 'Pusillin and the Elder Azj\'Tordin'), -- Phase 2
 (1, 7492, 0, '', '', 'Camp Mojache'), -- Phase 2
 (1, 7494, 0, '', '', 'Feathermoon Stronghold'), -- Phase 2
+(1, 7562, 0, '', '', 'Mor\'zul Bloodbringer'), -- Phase 2
+(1, 7637, 0, '', '', 'Emphasis on Sacrifice'), -- Phase 2
+(1, 7638, 0, '', '', 'Lord Grayson Shadowbreaker'), -- Phase 2
+(1, 7670, 0, '', '', 'Lord Grayson Shadowbreaker'), -- Phase 2
 (1, 8181, 0, '', '', 'Confront Yeh\'kinya'), -- Phase 4
 (1, 8800, 0, '', '', 'Cenarion Battlegear'), -- Phase 5
 (1, 8286, 0, '', '', 'What Tomorrow Brings'), -- Phase 5
@@ -52,16 +52,31 @@ INSERT INTO `disables` (`sourceType`, `entry`, `flags`, `params_0`, `params_1`, 
 (1, 8923, 0, '', '', 'A Supernatural Device'), -- Phase 4
 (1, 9023, 0, '', '', 'The Perfect Poison'), -- Phase 5
 (1, 9248, 0, '', '', 'A Humble Offering'), -- Phase 5
+(1, 10460, 0, '', '', 'Defender\'s Pledge'), -- Phase 10
+(1, 10461, 0, '', '', 'Restorer\'s Pledge'), -- Phase 10
+(1, 10462, 0, '', '', 'Champion\'s Pledge'), -- Phase 10
+(1, 10463, 0, '', '', 'Sage\'s Pledge'), -- Phase 10
+(1, 10575, 0, '', '', 'The Warden\'s Cage'), -- Phase 10
+(1, 10686, 0, '', '', 'The Warden\'s Cage'), -- Phase 10
+(1, 10883, 0, '', '', 'The Tempest Key'), -- Phase 9
 (1, 11009, 0, '', '', 'Ogre Heaven'), -- Phase 9
 (1, 11123, 0, '', '', 'Inspecting the Ruins'), -- Phase 7
 (1, 11124, 0, '', '', 'Inspecting the Ruins'), -- Phase 7
 (1, 11130, 0, '', '', 'Oooh, Shinies!'), -- Phase 11
+(1, 11143, 0, '', '', 'A Grim Connection'), -- Phase 7
+(1, 11204, 0, '', '', 'Return to Krog'), -- Phase 7
 (1, 11211, 0, '', '', 'Help for Mudsprocket'), -- Phase 7
+(1, 11212, 0, '', '', 'Tabetha\'s Farm'), -- Phase 7
+(1, 11213, 0, '', '', 'Check Up on Tabetha'), -- Phase 7
 (1, 11215, 0, '', '', 'Help Mudsprocket'), -- Phase 7
+(1, 11225, 0, '', '', 'The Hermit of Witch Hill'), -- Phase 7
 (1, 11481, 0, '', '', 'Crisis at the Sunwell'), -- Phase 12
+(1, 13432, 0, '', '', 'The Vials of Eternity'), -- Phase 9
 (1, 14100, 0, '', '', 'Relic of the Earthen Ring'), -- Phase 13
 (1, 14111, 0, '', '', 'Relic of the Earthen Ring'), -- Phase 13
 (1, 14351, 0, '', '', 'Battle of Hillsbrad'), -- Phase 13
+(1, 26012, 0, '', '', 'Trouble at Wyrmrest'), -- Phase 18
+(1, 26013, 0, '', '', 'Assault on the Sanctum'), -- Phase 18
 (2, 249, 3, '', '', 'Onyxia\'s Lair'), -- Phase 1
 (2, 269, 3, '', '', 'The Black Morass'), -- Phase 7
 (2, 309, 1, '', '', 'Zul\'Gurub'), -- Phase 4
@@ -212,6 +227,10 @@ INSERT INTO `disables` (`sourceType`, `entry`, `flags`, `params_0`, `params_1`, 
 (10, 18705, 0, '', '', 'Mature Black Dragon Sinew'), -- Phase 3
 (10, 18987, 0, '', '', 'Blackhand\'s Command'), -- Phase 3
 (10, 21877, 0, '', '', 'Netherweave Cloth'), -- Phase 7
+(10, 23777, 0, '', '', 'Diabolical Plans'), -- Phase 7
+(10, 23797, 0, '', '', 'Diabolical Plans'), -- Phase 7
 (10, 27859, 0, '', '', 'Zangar Caps'), -- Phase 7
 (10, 27860, 0, '', '', 'Purified Draenic Water'), -- Phase 7
-(10, 31952, 0, '', '', 'Khorium Lockbox'); -- Phase 7
+(10, 31952, 0, '', '', 'Khorium Lockbox'), -- Phase 7
+(10, 33114, 0, '', '', 'Sealed Letter'), -- Phase 7
+(10, 33115, 0, '', '', 'Sealed Letter'); -- Phase 7

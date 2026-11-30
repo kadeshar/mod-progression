@@ -2,9 +2,20 @@ UPDATE `creature` SET `phaseMask` = 16384 WHERE `id` IN (
     6109, -- Azuregos
     10182, -- Rokaro <Champion of the Horde>
     10321, -- Emberstrife
+    11701, -- Mor'vek <Ravasaur Trainers>
+    11705, -- Rayan Dawnrisen
+    11707, -- Joy Ar'nareth
+    11715, -- Talendria
+    11823, -- Vark Battlescar
+    13656, -- Willow <Twilight's Hammer>
+    13698, -- Keeper Marandis
+    13699, -- Selendra
+    13717, -- Centaur Pariah
+    13737, -- Marandis' Sister
     14373, -- Sage Korolusk
     14374, -- Scholar Runethorn
     14387, -- Lothos Riftwaker
+    14463, -- Daio the Decrepit
     14875, -- Molthor <Hand of Rastakhan>
     14876, -- Zandalar Headshrinker
     14887, -- Ysondre
@@ -59,6 +70,7 @@ UPDATE `creature` SET `phaseMask` = 16384 WHERE `id` IN (
     17641, -- Sunhawk Ambusher
     17711, -- Doomwalker
     18165, -- Archmage Cedric
+    18221, -- Holaaru
     18253, -- Archmage Leryda
     18255, -- Apprentice Darius
     18594, -- Dathris Sunstriker
@@ -173,6 +185,7 @@ UPDATE `creature` SET `phaseMask` = 16384 WHERE `id` IN (
     23766, -- Morgom
     23797, -- Moxie Steelgrille
     23835, -- Sergeant Amelyn
+    23843, -- Mordant Grimsby
     23858, -- Donna Brascoe
     23896, -- "Dirty" Michael Crowe <Fish Merchant>
     23905, -- Major Mills
@@ -322,6 +335,7 @@ UPDATE `creature` SET `phaseMask` = 16384 WHERE `id` IN (
     33964, -- Arcanist Firael <Emblem of Conquest Quartermaster>
     33993, -- Emalon the Storm Watcher
     34015, -- Tempest Warder
+    34158, -- Young Venomhide Ravasaur
     34526, -- Aponi Brightmane
     34528, -- Tahu Sagewind
     34765, -- Zelli Hotnozzle <Thunder Bluff Zeppelin Master>
@@ -434,6 +448,7 @@ UPDATE `creature` SET `position_x` = 2636.49, `position_y` = 417.815, `position_
 UPDATE `creature` SET `position_x` = 2622.5, `position_y` = 446.768, `position_z` = 73.7489, `orientation` = 2.77507 WHERE `id` = 3901; -- Illiyana
 UPDATE `creature` SET `position_x` = -3985.07, `position_y` = -13877.1, `position_z` = 92.0423, `orientation` = 5.13127 WHERE `id` = 16475; -- Megelon
 UPDATE `creature` SET `position_x` = -3613.43, `position_y` = -4463.9, `position_z` = 13.6227, `orientation` = 2.97522 WHERE `id` = 4456; -- Fiora Longears
+UPDATE `creature` SET `id` = 4947 WHERE `id` = 23949; -- Lieutenant Nath -> Theramore Lieutenant
 SET @cId := 5300000;
 DELETE FROM `creature` WHERE `id` IN (1748, 1749, 12397, 12657, 14720);
 INSERT INTO `creature` (`guid`, `id`, `map`, `zoneId`, `areaId`, `spawnMask`, `phaseMask`, `equipment_id`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecs`, `wander_distance`, `currentwaypoint`, `curhealth`, `curmana`, `MovementType`, `npcflag`, `unit_flags`, `dynamicflags`, `ScriptName`, `VerifiedBuild`, `CreateObject`, `Comment`) VALUES
