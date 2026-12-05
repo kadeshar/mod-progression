@@ -66,7 +66,8 @@ UPDATE `creature_template` SET `faction` = 7 WHERE `entry` IN (
 UPDATE `creature_template` SET `minlevel` = 77, `maxlevel` = 77 WHERE `entry` IN (
     4624, -- Booty Bay Bruiser
     9460, -- Gadgetzan Bruiser
-    11190 -- Everlook Bruiser
+    11190, -- Everlook Bruiser
+    22494 -- Cosmowrench Bruiser
 );
 UPDATE `creature_template` SET `minlevel` = 70 WHERE `entry` = 12380; -- Unliving Resident
 UPDATE `creature_template` SET `faction` = 190 WHERE `entry` = 706; -- Frostmane Troll Whelp
@@ -74,6 +75,7 @@ UPDATE `creature_template` SET `faction` = 2136 WHERE `entry` = 808; -- Grik'nir
 UPDATE `creature_template` SET `minlevel` = 83, `maxlevel` = 83 WHERE `entry` IN (
     2784, -- King Magni Bronzebeard <Lord of Ironforge>
     3057, -- Cairne Bloodhoof <High Chieftain>
+    3516, -- Arch Druid Fandral Staghelm
     4949, -- Thrall <Warchief>
     4968, -- Lady Jaina Proudmoore <Ruler of Theramore>
     7937, -- High Tinker Mekkatorque <King of Gnomes>
@@ -627,3 +629,5 @@ UPDATE `creature_template` SET `DamageModifier` = 18 WHERE `entry` = 15516; -- B
 UPDATE `creature_template` SET `DamageModifier` = 20.45 WHERE `entry` = 6109; -- Azuregos
 UPDATE `creature_template` SET `DamageModifier` = 21.45 WHERE `entry` = 15299; -- Viscidus
 UPDATE `creature_template` SET `DamageModifier` = 23.2 WHERE `entry` = 15312; -- Obsidian Nullifier
+UPDATE `creature_template` SET `subname` = 'Fishing Supplies', `npcflag` = `npcflag` | 16 WHERE `entry` = 18911; -- Juno Dufrain <Master Fishing Trainer>
+UPDATE `creature_template` SET `subname` = 'Reagents' WHERE `entry` = 2805; -- Deneb Walker <Reagents>

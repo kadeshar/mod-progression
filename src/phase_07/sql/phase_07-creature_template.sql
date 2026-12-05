@@ -12,6 +12,7 @@ UPDATE `creature_template` SET `minlevel` = 65, `maxlevel` = 65 WHERE `entry` IN
     1573, -- Gryth Thurden <Gryphon Master>
     1642, -- Northshire Guard
     1736, -- Deathguard Randolph
+    1737, -- Deathguard Oliver
     1739, -- Deathguard Phillip
     1741, -- Deathguard Bartrand
     1976, -- Stormwind City Patroller
@@ -175,6 +176,7 @@ UPDATE `creature_template` SET `minlevel` = 73, `maxlevel` = 73 WHERE `entry` IN
     1748, -- Highlord Bolvar Fordragon
     2784, -- King Magni Bronzebeard <Lord of Ironforge>
     3057, -- Cairne Bloodhoof <High Chieftain>
+    3516, -- Arch Druid Fandral Staghelm
     4949, -- Thrall <Warchief>
     4968, -- Lady Jaina Proudmoore <Ruler of Theramore>
     7937, -- High Tinker Mekkatorque <King of Gnomes>
@@ -193,7 +195,7 @@ UPDATE `creature_template` SET `minlevel` = 70, `maxlevel` = 70 WHERE `entry` IN
     15184, -- Cenarion Hold Infantry
     16378 -- Argent Sentry <The Argent Dawn>
 );
-UPDATE `creature_template` SET `minlevel` = 73, `maxlevel` = 73, `BaseAttackTime` = 800, `mingold` = 28305, `maxgold` = 36968, `AIName` = '', `flags_extra` = `flags_extra` | 1 WHERE `entry` = 12397; -- Lord Kazzak
+UPDATE `creature_template` SET `minlevel` = 73, `maxlevel` = 73, `DamageModifier` = 50, `BaseAttackTime` = 800, `mingold` = 28305, `maxgold` = 36968, `AIName` = '', `flags_extra` = `flags_extra` | 1 WHERE `entry` = 12397; -- Lord Kazzak
 UPDATE `creature_template` SET `minlevel` = 69, `maxlevel` = 70 WHERE `entry` IN (
     12377, -- Wailing Spectre
     12379, -- Unliving Caretaker
@@ -477,3 +479,4 @@ UPDATE `creature_template` SET `HealthModifier` = 4 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `HealthModifier` = 15 WHERE `entry` = 11878; -- Nathanos Blightcaller <Champion of the Banshee Queen>
 UPDATE `creature_template` SET `HealthModifier` = 50 WHERE `entry` = 1284; -- Archbishop Benedictus
+UPDATE `creature_template` SET `name` = 'Broken Exile' WHERE `entry` = 11198; -- Broken Exile

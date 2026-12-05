@@ -13,6 +13,7 @@ UPDATE `creature_template` SET `minlevel` = 55, `maxlevel` = 55 WHERE `entry` IN
     1573, -- Gryth Thurden <Gryphon Master>
     1642, -- Northshire Guard
     1736, -- Deathguard Randolph
+    1737, -- Deathguard Oliver
     1739, -- Deathguard Phillip
     1741, -- Deathguard Bartrand
     1976, -- Stormwind City Patroller
@@ -123,7 +124,7 @@ UPDATE `creature_template` SET `minlevel` = 60, `maxlevel` = 60, `rank` = 0 WHER
     20672, -- Royal Guard
     20674 -- Shield of Velen
 );
-UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63, `BaseAttackTime` = 2000, `mingold` = 1065700, `maxgold` = 1065700, `AIName` = 'SmartAI', `flags_extra` = `flags_extra` & ~1 WHERE `entry` = 12397; -- Lord Kazzak
+UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63, `DamageModifier` = 8.5, `BaseAttackTime` = 2000, `mingold` = 1065700, `maxgold` = 1065700, `AIName` = 'SmartAI', `flags_extra` = `flags_extra` & ~1 WHERE `entry` = 12397; -- Lord Kazzak
 UPDATE `creature_template` SET `minlevel` = 60, `maxlevel` = 60 WHERE `entry` IN (
     8383, -- Master Wood
     10540, -- Vol'jin
@@ -237,6 +238,7 @@ UPDATE `creature_template` SET `faction` = 37 WHERE `entry` = 808; -- Grik'nir t
 UPDATE `creature_template` SET `minlevel` = 63, `maxlevel` = 63 WHERE `entry` IN (
     2784, -- King Magni Bronzebeard <Lord of Ironforge>
     3057, -- Cairne Bloodhoof <High Chieftain>
+    3516, -- Arch Druid Fandral Staghelm
     4949, -- Thrall <Warchief>
     4968, -- Lady Jaina Proudmoore <Ruler of Theramore>
     7937, -- High Tinker Mekkatorque <King of Gnomes>
@@ -259,6 +261,7 @@ UPDATE `creature_template` SET `minlevel` = 73, `maxlevel` = 73 WHERE `entry` IN
     16802, -- Lor'themar Theron <Regent Lord of Quel'Thalas>
     17468 -- Prophet Velen
 );
+UPDATE `creature_template` SET `minlevel` = 70, `maxlevel` = 70 WHERE `entry` = 22494; -- Cosmowrench Bruiser
 UPDATE `creature_template` SET `faction` = 14 WHERE `entry` IN (
     2966, -- Battleboar
     3101, -- Vile Familiar
@@ -1094,3 +1097,6 @@ UPDATE `creature_template` SET `DamageModifier` = 25 WHERE `entry` IN (
 );
 UPDATE `creature_template` SET `DamageModifier` = 30 WHERE `entry` = 15516; -- Battleguard Sartura
 UPDATE `creature_template` SET `DamageModifier` = 33 WHERE `entry` = 15299; -- Viscidus
+UPDATE `creature_template` SET `name` = 'Draenei Exile' WHERE `entry` = 11198; -- Broken Exile
+UPDATE `creature_template` SET `subname` = 'Fishing Supplies', `npcflag` = `npcflag` & ~16 WHERE `entry` = 18911; -- Juno Dufrain <Master Fishing Trainer>
+UPDATE `creature_template` SET `subname` = 'Scrolls & Potions' WHERE `entry` = 2805; -- Deneb Walker <Reagents>

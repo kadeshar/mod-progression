@@ -20,6 +20,7 @@ INSERT INTO `smart_scripts` (`entryorguid`, `source_type`, `id`, `link`, `event_
 (12397, 0, 14, 0, 6, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 6, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Lord Kazzak - On Just Died - Say Line 6'),
 (12397, 0, 15, 0, 7, 0, 100, 0, 0, 0, 0, 0, 0, 0, 1, 5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Lord Kazzak - On Evade - Say Line 5'),
 (12397, 0, 16, 0, 0, 0, 100, 0, 180000, 180000, 0, 0, 0, 0, 1, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Lord Kazzak - In Combat - Say Line 4'),
+(12397, 0, 17, 0, 5, 0, 100, 0, 0, 0, 1, 0, 0, 0, 11, 21053, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 'Lord Kazzak - On Killed Player - Cast Capture Soul'),
 (14435, 0, 0, 0, 0, 0, 100, 0, 12000, 12000, 12000, 20000, 0, 0, 11, 23009, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 'Prince Thunderaan - In Combat - Cast \'Tendrils of Air\''),
 (14435, 0, 1, 0, 0, 0, 100, 0, 17000, 17000, 8000, 11000, 0, 0, 11, 23011, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 'Prince Thunderaan - In Combat - Cast \'Tears of the Wind Seeker\''),
 (14720, 0, 0, 0, 0, 0, 100, 0, 5000, 8000, 7000, 7000, 0, 0, 11, 16044, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 'High Overlord Saurfang - In Combat - Cast \'Cleave\''),

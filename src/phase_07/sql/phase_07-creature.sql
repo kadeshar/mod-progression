@@ -1,4 +1,6 @@
 UPDATE `creature` SET `phaseMask` = 1 WHERE `id` IN (
+    11705, -- Rayan Dawnrisen
+    11707, -- Joy Ar'nareth
     16287, -- Ambassador Sunsorrow
     16288, -- Advisor Sorrelon
     16840, -- Advisor Sevel
@@ -32,6 +34,7 @@ UPDATE `creature` SET `phaseMask` = 1 WHERE `id` IN (
     17531, -- Draenei Protector
     17541, -- Draenei Quartermaster
     18165, -- Archmage Cedric
+    18221, -- Holaaru
     19254, -- Warlord Dar'toon
     19859, -- Max Luna <Arena Battlemaster>
     19860, -- Katrina Turner
@@ -83,6 +86,7 @@ UPDATE `creature` SET `phaseMask` = 1 WHERE `id` IN (
     23723, -- Sergeant Lukas
     23797, -- Moxie Steelgrille
     23835, -- Sergeant Amelyn
+    23843, -- Mordant Grimsby
     23896, -- "Dirty" Michael Crowe <Fish Merchant>
     23905, -- Major Mills
     23942, -- Andello Porter <SI:7>
@@ -125,4 +129,5 @@ UPDATE `creature` SET `position_x` = -8240.33, `position_y` = -4648.71, `positio
 UPDATE `creature` SET `position_x` = 2977.16, `position_y` = -3261.14, `position_z` = 160.496, `orientation` = 2.79253 WHERE `id` = 3880; -- Sentinel Melyria Frostshadow
 UPDATE `creature` SET `position_x` = 3001.16, `position_y` = -3322.58, `position_z` = 152.267, `orientation` = 2.1293 WHERE `id` = 3901; -- Illiyana
 UPDATE `creature` SET `position_x` = 6482.97, `position_y` = 729.743, `position_z` = 8.40589, `orientation` = 1.8326 WHERE `id` = 4456; -- Fiora Longears
+UPDATE `creature` SET `id` = 23949 WHERE `id` = 4947; -- Theramore Lieutenant -> Lieutenant Nath
 DELETE FROM `creature` WHERE `id` = 12397; -- Lord Kazzak
